@@ -42,6 +42,19 @@ document.querySelectorAll('a[href^="#"]').forEach(link=>{
   });
 });
 
+/* Mobile navigation */
+const menuToggle=$('.menu-toggle'),navLinks=$('.nav-links');
+if(menuToggle&&navLinks){
+  menuToggle.addEventListener('click',()=>{
+    const isOpen=navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',String(isOpen));
+  });
+  navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
+    navLinks.classList.remove('open');
+    menuToggle.setAttribute('aria-expanded','false');
+  }));
+}
+
 /* Cursor trail */
 if(matchMedia('(pointer:fine)').matches){
   const trail=[];
@@ -130,6 +143,7 @@ async function sendToTelegram(form){
 
 /* ================= FORM ================= */
 const form=$('#my-form'),submit=$('.submit'),consent=$('#diagnostics-consent'),note=$('#location-note');
+const successMessage=$('[data-form-success]'),errorMessage=$('[data-form-error]'),progressBar=$('.send-progress span');
 
 if(!form){
   console.error('Form not found');
@@ -140,15 +154,64 @@ function locationData(){
   if(!consent.checked) return Promise.resolve();
   return new Promise(res=>{
     navigator.geolocation.getCurrentPosition(p=>{
-      hidden('lat',p.coords.latitude);
-      hidden('lng',p.coords.longitude);
+      const {latitude,longitude,accuracy}=p.coords;
+      hidden('lat',latitude);
+      hidden('lng',longitude);
+      hidden('location_accuracy_meters',Math.round(accuracy));
+      hidden('location_captured_at',new Date(p.timestamp).toLocaleString('ar-EG'));
+      hidden('location_map_url',`https://www.google.com/maps?q=${latitude},${longitude}`);
       res();
-    },()=>res());
+    },()=>res(),{enableHighAccuracy:true,timeout:15000,maximumAge:0});
   });
+}
+
+function setFormMessage(message){
+  successMessage.style.display=message==='success'?'block':'none';
+  errorMessage.style.display=message==='error'?'block':'none';
+}
+
+function validateForm(){
+  let valid=true;
+  $$('[data-form-field]',form).forEach(field=>{
+    const error=field.closest('label').querySelector('.field-error');
+    if(field.validity.valid){ error.textContent=''; return; }
+    valid=false;
+    error.textContent=field.validity.valueMissing?'\u0647\u0630\u0627 \u0627\u0644\u062d\u0642\u0644 \u0645\u0637\u0644\u0648\u0628.':field.validity.typeMismatch?'\u0623\u062f\u062e\u0644 \u0628\u0631\u064a\u062f\u064b\u0627 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\u064b\u0627 \u0635\u062d\u064a\u062d\u064b\u0627.':field.validity.tooShort?'\u0627\u0644\u0631\u0633\u0627\u0644\u0629 \u0642\u0635\u064a\u0631\u0629 \u062c\u062f\u064b\u0627.':'\u062a\u062d\u0642\u0642 \u0645\u0646 \u0647\u0630\u0627 \u0627\u0644\u062d\u0642\u0644.';
+  });
+  return valid;
 }
 
 if(form) form.addEventListener('submit',async e=>{
   e.preventDefault();
+
+  setFormMessage();
+  if(!validateForm()) return;
+  if(!window.emailjs){
+    console.error('EmailJS failed to load.');
+    setFormMessage('error');
+    return;
+  }
+
+  submit.disabled=true;
+  submit.classList.add('loading');
+  progressBar.style.width='35%';
+  if(consent.checked) await locationData();
+
+  try{
+    const {emailjsServiceId,emailjsTemplateId,emailjsPublicKey}=form.dataset;
+    await emailjs.sendForm(emailjsServiceId,emailjsTemplateId,form,{publicKey:emailjsPublicKey});
+    progressBar.style.width='100%';
+    setFormMessage('success');
+    form.reset();
+  }catch(err){
+    console.error('Unable to send form:',err);
+    setFormMessage('error');
+  }finally{
+    submit.disabled=false;
+    submit.classList.remove('loading');
+    setTimeout(()=>progressBar.style.width='0',400);
+  }
+  return;
 
   submit.disabled=true;
 
