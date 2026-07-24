@@ -1,0 +1,705 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="NovaCore — حلول رقمية متقدمة لبناء منتجات ويب وذكاء اصطناعي قابلة للنمو."
+    />
+    <meta name="theme-color" content="#0f172a" />
+    <meta property="og:title" content="NovaCore | نصنع المستقبل الرقمي" />
+    <meta
+      property="og:description"
+      content="شريكك التقني لبناء تجارب رقمية أسرع وأكثر ذكاءً."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>NovaCore | نصنع المستقبل الرقمي</title>
+  </head>
+  <body>
+    <div class="loading-screen" aria-label="جارٍ التحميل">
+      <div class="loader-mark">N</div>
+      <p>تهيئة التجربة الرقمية</p>
+      <span></span>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <header class="site-header" id="home">
+      <nav class="container nav" aria-label="التنقل الرئيسي">
+        <a class="brand" href="#home" aria-label="NovaCore الرئيسية"
+          ><i class="fa-solid fa-cube"></i><span>NOVA</span>CORE</a
+        >
+        <button
+          class="menu-toggle"
+          aria-label="فتح القائمة"
+          aria-expanded="false"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <div class="nav-links">
+          <a href="#about">عنّا</a><a href="#services">الخدمات</a
+          ><a href="#portfolio">أعمالنا</a><a href="#pricing">الأسعار</a
+          ><a href="#contact" class="nav-cta"
+            >لنبدأ مشروعك <i class="fa-solid fa-arrow-left"></i
+          ></a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero container section">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> شريكك في التحول الرقمي</p>
+          <h1>نبني منتجات رقمية<br /><em>تسبق التوقعات.</em></h1>
+          <p class="hero-text">
+            من أول فكرة إلى إطلاقٍ قابل للقياس؛ نصنع مواقع ومنتجات ذكية تمنح
+            علامتك التجارية حضوراً لا يمكن تجاهله.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#contact"
+              >ابدأ محادثة <i class="fa-solid fa-arrow-left"></i></a
+            ><a class="button ghost" href="#portfolio"
+              ><i class="fa-solid fa-play"></i> استكشف أعمالنا</a
+            >
+          </div>
+          <div class="hero-trust">
+            <div class="avatars"><b>م</b><b>ل</b><b>ر</b><b>+12</b></div>
+            <p>موثوق من فرق طموحة<br /><strong>في 8 دول</strong></p>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <div class="dashboard-card">
+            <div class="dash-top">
+              <span>نظرة عامة</span><i class="fa-solid fa-ellipsis"></i>
+            </div>
+            <div class="chart">
+              <i></i><i></i><i></i><i></i><i></i
+              ><svg viewBox="0 0 300 100" preserveAspectRatio="none">
+                <path
+                  d="M0 83 C45 73 43 58 80 63 S120 29 151 44 S180 59 210 34 S250 20 300 4"
+                />
+              </svg>
+            </div>
+            <div class="dash-stats">
+              <div><small>النمو</small><strong>+ 48.6%</strong></div>
+              <div><small>الإيرادات</small><strong>$84,250</strong></div>
+            </div>
+          </div>
+          <div class="float-card code-card">
+            <i class="fa-solid fa-code"></i>
+            <div><small>حلول قابلة للتوسع</small><b>Clean Architecture</b></div>
+          </div>
+          <div class="float-card ai-card">
+            <span>✦</span>
+            <div><small>مدعوم بالذكاء</small><b>AI Insights</b></div>
+          </div>
+        </div>
+      </section>
+      <section class="brands container reveal" aria-label="تقنياتنا">
+        <p>نحوّل التعقيد إلى قيمة باستخدام تقنيات موثوقة</p>
+        <div>
+          <span>HTML<span>5</span></span
+          ><span>PYTHON</span><span>Open<span>CV</span></span
+          ><span>REACT</span><span>AI LABS</span>
+        </div>
+      </section>
+      <section class="section container split" id="about">
+        <div class="about-art reveal">
+          <div class="grid-art"></div>
+          <div class="about-panel">
+            <span>منذ</span><strong>2017</strong><small>نبني بثقة</small>
+          </div>
+          <div class="pixel p1"></div>
+          <div class="pixel p2"></div>
+        </div>
+        <div class="section-copy reveal">
+          <p class="eyebrow"><span></span> لماذا NovaCore</p>
+          <h2>تكنولوجيا إنسانية.<br />نتائج <em>حقيقية.</em></h2>
+          <p>
+            لا نكتفي بتقديم كود جميل؛ نغوص في أهدافك لنصمم تجربة رقمية واضحة،
+            سريعة، ومصمّمة لتتحسن مع كل تفاعل.
+          </p>
+          <div class="metrics">
+            <div>
+              <strong data-count="120">0</strong><span>مشروع مُطلق</span>
+            </div>
+            <div>
+              <strong data-count="98">0</strong><span>رضا العملاء %</span>
+            </div>
+            <div><strong data-count="8">0</strong><span>سنوات خبرة</span></div>
+          </div>
+          <a href="#contact" class="text-link"
+            >اعرف قصتنا <i class="fa-solid fa-arrow-left"></i
+          ></a>
+        </div>
+      </section>
+      <section class="section services-wrap" id="services">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow"><span></span> ما الذي نُتقنه</p>
+              <h2>كل ما تحتاجه لتتقدم<br /><em>بثقة.</em></h2>
+            </div>
+            <p>
+              فريق متخصص يجمع بين الاستراتيجية والتصميم والهندسة؛ لتبقى كل
+              التفاصيل تحت سقف واحد.
+            </p>
+          </div>
+          <div class="services-grid">
+            <article class="service-card reveal">
+              <i class="fa-solid fa-globe"></i>
+              <h3>تطوير الويب</h3>
+              <p>
+                مواقع وتطبيقات سريعة، متجاوبة، ومصممة لتحويل الزيارة إلى فرصة.
+              </p>
+              <a href="#contact" aria-label="اسأل عن تطوير الويب"
+                >اكتشف الخدمة <i class="fa-solid fa-arrow-left"></i
+              ></a>
+            </article>
+            <article class="service-card reveal">
+              <i class="fa-brands fa-python"></i>
+              <h3>حلول Python</h3>
+              <p>خدمات خلفية وأدوات بيانات موثوقة تختصر العمل وتدعم نموك.</p>
+              <a href="#contact"
+                >اكتشف الخدمة <i class="fa-solid fa-arrow-left"></i
+              ></a>
+            </article>
+            <article class="service-card featured reveal">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+              <h3>الذكاء الاصطناعي</h3>
+              <p>نماذج ذكية تحوّل بياناتك إلى قرارات وتجارب أكثر تخصيصاً.</p>
+              <a href="#contact"
+                >اكتشف الخدمة <i class="fa-solid fa-arrow-left"></i
+              ></a>
+            </article>
+            <article class="service-card reveal">
+              <i class="fa-solid fa-eye"></i>
+              <h3>OpenCV والرؤية</h3>
+              <p>حلول رؤية حاسوبية دقيقة للأتمتة، الجودة، والتحليل المرئي.</p>
+              <a href="#contact"
+                >اكتشف الخدمة <i class="fa-solid fa-arrow-left"></i
+              ></a>
+            </article>
+            <article class="service-card reveal">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+              <h3>React Native</h3>
+              <p>تطبيق واحد أنيق يعمل بكفاءة على iOS وAndroid.</p>
+              <a href="#contact"
+                >اكتشف الخدمة <i class="fa-solid fa-arrow-left"></i
+              ></a>
+            </article>
+            <article class="service-card reveal">
+              <i class="fa-solid fa-gears"></i>
+              <h3>الأتمتة</h3>
+              <p>سير عمل متصل يزيل المهام المتكررة ويرفع إنتاجية فريقك.</p>
+              <a href="#contact"
+                >اكتشف الخدمة <i class="fa-solid fa-arrow-left"></i
+              ></a>
+            </article>
+            <article class="service-card reveal">
+              <i class="fa-solid fa-shield-halved"></i>
+              <h3>الأمن السيبراني</h3>
+              <p>مراجعات وحماية عملية للأصول والبيانات التي تهمك.</p>
+              <a href="#contact"
+                >اكتشف الخدمة <i class="fa-solid fa-arrow-left"></i
+              ></a>
+            </article>
+            <article class="service-card reveal">
+              <i class="fa-solid fa-desktop"></i>
+              <h3>تطبيقات سطح المكتب</h3>
+              <p>برمجيات مستقرة لأعمالك الداخلية وتجارب العملاء المتخصصة.</p>
+              <a href="#contact"
+                >اكتشف الخدمة <i class="fa-solid fa-arrow-left"></i
+              ></a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section container" id="portfolio">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span></span> أعمال مختارة</p>
+            <h2>أفكار تحولت إلى<br /><em>أثر ملموس.</em></h2>
+          </div>
+          <div class="filters" role="group" aria-label="تصفية الأعمال">
+            <button class="active" data-filter="all">الكل</button
+            ><button data-filter="web">ويب</button
+            ><button data-filter="ai">ذكاء اصطناعي</button
+            ><button data-filter="app">تطبيقات</button>
+          </div>
+        </div>
+        <div class="portfolio-grid">
+          <article class="project project-large reveal" data-category="web">
+            <img
+              loading="lazy"
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1100&q=80"
+              alt="لوحة تحليلات رقمية"
+            />
+            <div class="project-overlay">
+              <span>منصة بيانات</span>
+              <h3>Pulse Analytics</h3>
+              <p>تحويل البيانات المعقدة إلى قرارات يومية واضحة.</p>
+              <div>
+                <a href="#contact"
+                  >معاينة <i class="fa-solid fa-arrow-left"></i></a
+                ><a href="#contact" aria-label="مصدر المشروع"
+                  ><i class="fa-solid fa-arrow-up-right-from-square"></i
+                ></a>
+              </div>
+            </div>
+          </article>
+          <article class="project reveal" data-category="ai">
+            <img
+              loading="lazy"
+              src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80"
+              alt="ذكاء اصطناعي"
+            />
+            <div class="project-overlay">
+              <span>ذكاء اصطناعي</span>
+              <h3>Visionary AI</h3>
+              <div>
+                <a href="#contact"
+                  >معاينة <i class="fa-solid fa-arrow-left"></i
+                ></a>
+              </div>
+            </div>
+          </article>
+          <article class="project reveal" data-category="app">
+            <img
+              loading="lazy"
+              src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=800&q=80"
+              alt="تطبيق جوال"
+            />
+            <div class="project-overlay">
+              <span>تطبيق جوال</span>
+              <h3>FinFlow</h3>
+              <div>
+                <a href="#contact"
+                  >معاينة <i class="fa-solid fa-arrow-left"></i
+                ></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="section gallery-section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow"><span></span> من الاستوديو</p>
+              <h2>تفاصيل تصنع<br /><em>الفارق.</em></h2>
+            </div>
+            <p>نؤمن أن أفضل المنتجات تتكون من مئات القرارات الصغيرة المتقنة.</p>
+          </div>
+          <div class="gallery-grid reveal">
+            <button
+              data-image="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1400&q=85"
+            >
+              <img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=75"
+                alt="فريق يتعاون"
+              /><span><i class="fa-solid fa-expand"></i></span></button
+            ><button
+              data-image="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1400&q=85"
+            >
+              <img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=800&q=75"
+                alt="جلسة عمل"
+              /><span><i class="fa-solid fa-expand"></i></span></button
+            ><button
+              data-image="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1400&q=85"
+            >
+              <img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&q=75"
+                alt="اجتماع عمل"
+              /><span><i class="fa-solid fa-expand"></i></span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="section stats-band">
+        <div class="container stats-grid reveal">
+          <div>
+            <strong data-count="24">0</strong><span>عضواً في الفريق</span>
+          </div>
+          <div>
+            <strong data-count="8">0</strong><span>دول حول العالم</span>
+          </div>
+          <div><strong data-count="99">0</strong><span>معدل تسليم %</span></div>
+          <div>
+            <strong data-count="4.9">0</strong><span>تقييم العملاء / 5</span>
+          </div>
+        </div>
+      </section>
+      <section class="section container features">
+        <div class="feature-copy reveal">
+          <p class="eyebrow"><span></span> طريقة عمل أذكى</p>
+          <h2>وضوح في كل مرحلة.<br /><em>جودة في كل تسليم.</em></h2>
+          <p>
+            عملية خفيفة ومنضبطة تبقيك قريباً من التفاصيل المهمة، بلا مفاجآت أو
+            اجتماعات لا تنتهي.
+          </p>
+          <a class="button primary" href="#contact"
+            >تحدث إلى خبير <i class="fa-solid fa-arrow-left"></i
+          ></a>
+        </div>
+        <div class="feature-list reveal">
+          <article>
+            <b>01</b>
+            <div>
+              <h3>استكشاف مركز</h3>
+              <p>نصغي للسياق، الأهداف، والناس الذين سيستخدمون المنتج.</p>
+            </div>
+          </article>
+          <article>
+            <b>02</b>
+            <div>
+              <h3>تصميم وتجريب</h3>
+              <p>نحوّل الأفكار إلى نماذج قابلة للاختبار قبل البناء الكامل.</p>
+            </div>
+          </article>
+          <article>
+            <b>03</b>
+            <div>
+              <h3>هندسة وإطلاق</h3>
+              <p>نبني بهيكل نظيف ونطلق مع قياس واضح للأثر.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="section container" id="pricing">
+        <div class="center-heading reveal">
+          <p class="eyebrow"><span></span> استثمار واضح</p>
+          <h2>اختر نقطة البداية<br /><em>المناسبة لك.</em></h2>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card reveal">
+            <h3>Starter</h3>
+            <p>انطلاقة متينة للمشاريع الجديدة.</p>
+            <strong><small>$</small>1,500</strong><span>ابتداءً من</span>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> موقع حتى 5 صفحات</li>
+              <li><i class="fa-solid fa-check"></i> تصميم متجاوب</li>
+              <li><i class="fa-solid fa-check"></i> أساسيات SEO</li>
+            </ul>
+            <a class="button ghost" href="#contact">ابدأ الآن</a>
+          </article>
+          <article class="price-card popular reveal">
+            <span class="popular-label">الأكثر اختياراً</span>
+            <h3>Professional</h3>
+            <p>للعلامات التي تريد النمو بسرعة.</p>
+            <strong><small>$</small>4,500</strong><span>ابتداءً من</span>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> تجربة مخصصة كاملة</li>
+              <li><i class="fa-solid fa-check"></i> لوحة تحكم وتكاملات</li>
+              <li><i class="fa-solid fa-check"></i> دعم لمدة 90 يوماً</li>
+            </ul>
+            <a class="button primary" href="#contact">ابدأ الآن</a>
+          </article>
+          <article class="price-card reveal">
+            <h3>Enterprise</h3>
+            <p>حلول استراتيجية للتوسع الكبير.</p>
+            <strong>حسب النطاق</strong><span>خطة مخصصة</span>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> منتج رقمي متكامل</li>
+              <li><i class="fa-solid fa-check"></i> تكاملات وذكاء اصطناعي</li>
+              <li><i class="fa-solid fa-check"></i> فريق مخصص</li>
+            </ul>
+            <a class="button ghost" href="#contact">لنتحدث</a>
+          </article>
+        </div>
+      </section>
+      <section class="section testimonials">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow"><span></span> شهادات نفتخر بها</p>
+              <h2>شراكات تبني<br /><em>الثقة.</em></h2>
+            </div>
+            <div class="slider-controls">
+              <button class="prev" aria-label="السابق">
+                <i class="fa-solid fa-arrow-right"></i></button
+              ><button class="next" aria-label="التالي">
+                <i class="fa-solid fa-arrow-left"></i>
+              </button>
+            </div>
+          </div>
+          <div class="testimonial-window reveal">
+            <div class="testimonial-track">
+              <article class="testimonial">
+                <div class="stars">★★★★★</div>
+                <blockquote>
+                  “لم يقدّموا موقعاً رائعاً فقط؛ بل ساعدونا على إعادة تعريف رحلة
+                  عميلنا بالكامل. النتيجة كانت أسرع من توقعاتنا.”
+                </blockquote>
+                <div class="person">
+                  <b>س</b>
+                  <div>
+                    <strong>سارة محمود</strong><span>مديرة النمو، Bloom</span>
+                  </div>
+                </div>
+              </article>
+              <article class="testimonial">
+                <div class="stars">★★★★★</div>
+                <blockquote>
+                  “فريق عملي، واضح، ودقيق في كل تفصيلة. لوحة البيانات التي بنوها
+                  وفّرت علينا ساعات كل أسبوع.”
+                </blockquote>
+                <div class="person">
+                  <b>ع</b>
+                  <div>
+                    <strong>عمر سالم</strong><span>المؤسس، FinPeak</span>
+                  </div>
+                </div>
+              </article>
+              <article class="testimonial">
+                <div class="stars">★★★★★</div>
+                <blockquote>
+                  “ترجموا فكرة معقدة إلى منتج بسيط يحب الناس استخدامه. هذه
+                  الشراكة غيرت سرعة تنفيذنا.”
+                </blockquote>
+                <div class="person">
+                  <b>ن</b>
+                  <div>
+                    <strong>ندى عادل</strong><span>قائدة المنتج، Orbit</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section container faq" id="faq">
+        <div class="section-copy reveal">
+          <p class="eyebrow"><span></span> أسئلة شائعة</p>
+          <h2>كل ما تريد<br /><em>معرفته.</em></h2>
+          <p>
+            لم تجد إجابة لسؤالك؟ أرسل لنا رسالة وسنعود إليك خلال يوم عمل واحد.
+          </p>
+          <a class="text-link" href="#contact"
+            >تواصل معنا <i class="fa-solid fa-arrow-left"></i
+          ></a>
+        </div>
+        <div class="accordion reveal">
+          <article class="open">
+            <button aria-expanded="true">
+              كيف تبدأون مشروعاً جديداً؟<i class="fa-solid fa-plus"></i>
+            </button>
+            <div>
+              <p>
+                نبدأ بجلسة استكشاف قصيرة لفهم أهدافك والجمهور والنجاح الذي تتطلع
+                إليه، ثم نشاركك نطاقاً وخطة واضحة قبل أي التزام.
+              </p>
+            </div>
+          </article>
+          <article>
+            <button aria-expanded="false">
+              كم يستغرق تنفيذ الموقع؟<i class="fa-solid fa-plus"></i>
+            </button>
+            <div>
+              <p>
+                تستغرق المشاريع التعريفية غالباً من 3 إلى 6 أسابيع، بينما تتحدد
+                المنتجات المعقدة بعد مرحلة الاكتشاف.
+              </p>
+            </div>
+          </article>
+          <article>
+            <button aria-expanded="false">
+              هل يمكنكم العمل مع فريقنا الداخلي؟<i class="fa-solid fa-plus"></i>
+            </button>
+            <div>
+              <p>
+                بالتأكيد. نتكامل بسلاسة مع فرق التصميم والتسويق والهندسة، ونعمل
+                بأدوات شفافة وتحديثات منتظمة.
+              </p>
+            </div>
+          </article>
+          <article>
+            <button aria-expanded="false">
+              هل تقدمون دعماً بعد الإطلاق؟<i class="fa-solid fa-plus"></i>
+            </button>
+            <div>
+              <p>
+                نعم، نوفر خطط دعم وتحسين مستمر تحافظ على أمان وأداء منتجك بعد
+                الإطلاق.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="section contact-section" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-copy reveal">
+            <p class="eyebrow"><span></span> الخطوة التالية</p>
+            <h2>لنصنع شيئاً<br /><em>استثنائياً معاً.</em></h2>
+            <p>
+              شاركنا فكرتك، التحدي الذي تواجهه، أو حتى مجرد طموح كبير. فريقنا
+              جاهز للاستماع.
+            </p>
+            <div class="contact-points">
+              <p>
+                <i class="fa-regular fa-envelope"></i> hello@novacore.studio
+              </p>
+              <p>
+                <i class="fa-solid fa-location-dot"></i> نعمل عن بُعد، أينما كنت
+              </p>
+            </div>
+          </div>
+          <div class="form-card reveal">
+            <div
+              data-form-success
+              class="form-message success"
+              aria-live="polite"
+            >
+              <i class="fa-solid fa-circle-check"></i> وصلت رسالتك بنجاح. شكراً
+              لثقتك!
+            </div>
+            <div data-form-error class="form-message error" aria-live="polite">
+              تعذر الإرسال الآن. حاول مرة أخرى بعد قليل.
+            </div>
+            <form
+              id="my-form"
+              data-emailjs-service-id="service_kz7c4bq"
+              data-emailjs-template-id="template_tvaw1f4"
+              data-emailjs-public-key="SPdZJDduO4XO802vG"
+              novalidate
+            >
+              <div class="form-row">
+                <label
+                  >الاسم الكامل<input
+                    name="name"
+                    data-form-field
+                    required
+                    autocomplete="name"
+                    placeholder="مثال: أحمد محمد" /><span
+                    class="field-error"
+                  ></span></label
+                ><label
+                  >البريد الإلكتروني<input
+                    type="email"
+                    name="email"
+                    data-form-field
+                    required
+                    autocomplete="email"
+                    placeholder="name@company.com" /><span
+                    data-form-error="email"
+                    class="field-error"
+                  ></span
+                ></label>
+              </div>
+              <div class="form-row">
+                <label
+                  >رقم الهاتف<input
+                    type="tel"
+                    name="phone"
+                    data-form-field
+                    required
+                    autocomplete="tel"
+                    placeholder="+20 100 000 0000" /><span
+                    class="field-error"
+                  ></span></label
+                ><label
+                  >موضوع الرسالة<input
+                    name="subject"
+                    data-form-field
+                    required
+                    placeholder="كيف يمكننا مساعدتك؟" /><span
+                    class="field-error"
+                  ></span
+                ></label>
+              </div>
+              <label
+                >رسالتك<textarea
+                  name="message"
+                  data-form-field
+                  required
+                  minlength="10"
+                  placeholder="أخبرنا قليلاً عن مشروعك..."
+                ></textarea
+                ><span
+                  data-form-error="message"
+                  class="field-error"
+                ></span></label
+              ><label class="consent"
+                ><input type="checkbox" id="diagnostics-consent" /><span
+                  >أوافق على إرفاق معلومات تقنية وموقع تقريبي لتحسين متابعة
+                  طلبي. يمكن إرسال الرسالة دونها.</span
+                ></label
+              >
+              <p class="location-note" id="location-note">
+                لن نطلب موقعك الدقيق إلا بعد موافقتك.
+              </p>
+              <div class="send-progress"><span></span></div>
+              <button
+                type="submit"
+                class="button primary submit"
+              >
+                <b>أرسل رسالتك</b><i class="fa-solid fa-arrow-left"></i
+                ><span class="spinner"></span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container footer-top">
+        <a class="brand" href="#home"
+          ><i class="fa-solid fa-cube"></i><span>NOVA</span>CORE</a
+        >
+        <div>
+          <a href="#about">عنّا</a><a href="#services">خدماتنا</a
+          ><a href="#portfolio">أعمالنا</a><a href="#faq">الأسئلة الشائعة</a>
+        </div>
+        <div class="socials">
+          <a href="#" aria-label="LinkedIn"
+            ><i class="fa-brands fa-linkedin-in"></i></a
+          ><a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a
+          ><a href="#" aria-label="Instagram"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 NovaCore Studio. جميع الحقوق محفوظة.</span>
+        <div>
+          <a href="#privacy">سياسة الخصوصية</a
+          ><a href="#terms">شروط الاستخدام</a>
+        </div>
+      </div>
+    </footer>
+    <div
+      class="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="عرض الصورة"
+      hidden
+    >
+      <button aria-label="إغلاق"><i class="fa-solid fa-xmark"></i></button
+      ><img src="" alt="" />
+    </div>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  </body>
+</html>
